@@ -1,0 +1,12 @@
+{
+  "name": "LocalLink",
+  "private": true,
+  "scripts": {
+    "client": "npm --prefix Frontend run dev",
+    "server": "npm --prefix Backend run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

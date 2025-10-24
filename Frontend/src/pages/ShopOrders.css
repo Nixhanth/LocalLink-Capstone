@@ -1,0 +1,20 @@
+.shop-orders-container {
+  max-width: 800px;
+  margin: 40px auto;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 20px;
+}
+
+.shop-order-list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.shop-order-card {
+  padding: 20px;
+  border: 2px solid #0b5d1e;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 0 5px #ccc;
+}

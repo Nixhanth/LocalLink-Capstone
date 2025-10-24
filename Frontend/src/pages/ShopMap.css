@@ -1,0 +1,10 @@
+.map-container {
+  padding: 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.map-container h2 {
+  margin-bottom: 20px;
+  color: #0b5d1e;
+}

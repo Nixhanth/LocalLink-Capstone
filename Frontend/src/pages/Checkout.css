@@ -1,0 +1,31 @@
+.checkout-container {
+  max-width: 600px;
+  margin: 40px auto;
+  border: 2px solid #0b5d1e;
+  padding: 25px;
+  border-radius: 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.checkout-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.place-order-btn {
+  padding: 10px;
+  background-color: #0b5d1e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.checkout-message {
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+}

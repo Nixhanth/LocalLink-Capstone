@@ -1,0 +1,39 @@
+.cart-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 2px solid #0b5d1e;
+  border-radius: 10px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+}
+
+input[type="number"] {
+  width: 60px;
+  padding: 5px;
+}
+
+.checkout-btn, .clear-btn {
+  background-color: #0b5d1e;
+  color: white;
+  padding: 10px;
+  margin: 10px 5px 0 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.clear-btn {
+  background-color: #dc3545;
+}
