@@ -1,0 +1,19 @@
+.order-detail-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  border: 2px solid #0b5d1e;
+  border-radius: 10px;
+  background: #fff;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.order-detail-container h2 {
+  color: #0b5d1e;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style-type: circle;
+  padding-left: 20px;
+}
